@@ -282,7 +282,7 @@
                   "type": "_accordion-row",
                   "settings": {
                     "heading": "Product Description",
-                    "open_by_default": false,
+                    "open_by_default": true,
                     "icon": "clipboard",
                     "width": 24
                   },
