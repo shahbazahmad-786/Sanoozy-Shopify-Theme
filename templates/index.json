@@ -73,7 +73,7 @@
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
-        "image_1": "shopify://shop_images/Festive_Gol_Gappa_Delight_2.png",
+        "image_1": "shopify://shop_images/Joyful_Golden-Hour_Pani_Puri_Feast.png",
         "media_type_2": "image",
         "stack_media_on_mobile": false,
         "custom_mobile_media": true,
@@ -1295,46 +1295,6 @@
     },
     "179210121512f8dce1": {
       "type": "_blocks",
-      "blocks": {
-        "judge_me_reviews_cards_carousel_eCwm7g": {
-          "type": "shopify://apps/judge-me-reviews/blocks/cards_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "show_sample_reviews": true,
-            "reviews_selection": "product_reviews",
-            "products": [],
-            "filter_pinned": false,
-            "filter_featured": false,
-            "filter_custom_tags": "",
-            "star_rating": "4_to_5_star",
-            "show_review_media": false,
-            "display_order": "media_first",
-            "no_image_fallback": "review_text_only",
-            "max_reviews": 30,
-            "review_length": "large",
-            "text_size": "medium",
-            "image_ratio": "1",
-            "reviews_shown": 4,
-            "show_reviewer_name": true,
-            "show_product_name": true,
-            "hide_arrows_mobile": true,
-            "arrows_position": "sides",
-            "max_width": 1100,
-            "corner_styling": "round",
-            "header_text_color": "#5f3300",
-            "text_color": "#5f3300",
-            "card_color": "#f9f9f9",
-            "stars_color": "#ffb20f",
-            "arrows_color": "#5f3300",
-            "transition_speed": 5,
-            "header_text": "Customers are saying",
-            "show_average_rating": true,
-            "rating_display": "default"
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_cards_carousel_eCwm7g"
-      ],
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -1503,7 +1463,6 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/badam.png",
                 "link": "shopify://products/6-pack-barley-drink-in-3-different-flavors",
                 "image_ratio": "adapt",
                 "width": "custom",
@@ -1571,7 +1530,6 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/kaju.png",
                 "link": "shopify://products/6-pack-barley-drink-in-3-different-flavors",
                 "image_ratio": "adapt",
                 "width": "custom",
@@ -1639,7 +1597,6 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/pista.png",
                 "link": "shopify://products/6-pack-barley-drink-in-3-different-flavors",
                 "image_ratio": "adapt",
                 "width": "custom",
@@ -1729,7 +1686,6 @@
           "type": "image",
           "name": "t:names.image",
           "settings": {
-            "image": "shopify://shop_images/badam_image_jpg.jpg",
             "link": "shopify://products/6-pack-barley-drink-in-3-different-flavors",
             "image_ratio": "adapt",
             "width": "fill",
@@ -1875,7 +1831,6 @@
           "type": "image",
           "name": "t:names.image",
           "settings": {
-            "image": "shopify://shop_images/Web_image_2_jpg.jpg",
             "link": "shopify://products/6-pack-barley-drink-in-3-different-flavors",
             "image_ratio": "adapt",
             "width": "fill",
@@ -1959,7 +1914,6 @@
           "type": "image",
           "name": "t:names.image",
           "settings": {
-            "image": "shopify://shop_images/pista_image_jpg.jpg",
             "link": "shopify://products/6-pack-barley-drink-in-3-different-flavors",
             "image_ratio": "adapt",
             "width": "fill",
