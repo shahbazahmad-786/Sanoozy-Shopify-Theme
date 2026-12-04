@@ -68,6 +68,13 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "beez_sub_bundle_subscribee_anchor_i6QXdb": {
+              "type": "shopify://apps/beez-sub-bundle/blocks/subscribee-anchor/019cdbf8-68ec-7ca5-9eaf-1286d0672ce2",
+              "settings": {
+                "product": "ready-to-fry-fish-crackers-with-soup-40-crackers-35g-soup-mix-special-winter-combo",
+                "after_add_to_cart": "redirect"
+              }
+            },
             "group_8fkkWP": {
               "type": "group",
               "name": "Header",
@@ -365,6 +372,7 @@
             }
           },
           "block_order": [
+            "beez_sub_bundle_subscribee_anchor_i6QXdb",
             "group_8fkkWP",
             "buy_buttons_NmYpFG",
             "accordion_9DnDRj"
