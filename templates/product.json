@@ -68,13 +68,6 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "beez_sub_bundle_subscribee_anchor_CeriAf": {
-              "type": "shopify://apps/beez-sub-bundle/blocks/subscribee-anchor/019cdbf8-68ec-7ca5-9eaf-1286d0672ce2",
-              "settings": {
-                "product": "",
-                "after_add_to_cart": "redirect"
-              }
-            },
             "group_8fkkWP": {
               "type": "group",
               "name": "Header",
@@ -221,12 +214,20 @@
                   "block_order": [
                     "price_UN6aHJ"
                   ]
+                },
+                "beez_sub_bundle_subscribee_anchor_LgGDLg": {
+                  "type": "shopify://apps/beez-sub-bundle/blocks/subscribee-anchor/019cdbf8-68ec-7ca5-9eaf-1286d0672ce2",
+                  "settings": {
+                    "product": "",
+                    "after_add_to_cart": "redirect"
+                  }
                 }
               },
               "block_order": [
                 "review_n9yRQW",
                 "text_7VVz8U",
-                "group_b7xNnM"
+                "group_b7xNnM",
+                "beez_sub_bundle_subscribee_anchor_LgGDLg"
               ]
             },
             "buy_buttons_NmYpFG": {
@@ -372,7 +373,6 @@
             }
           },
           "block_order": [
-            "beez_sub_bundle_subscribee_anchor_CeriAf",
             "group_8fkkWP",
             "buy_buttons_NmYpFG",
             "accordion_9DnDRj"
