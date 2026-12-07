@@ -296,6 +296,7 @@
         "logo_38acff",
         "button_3cL8kq"
       ],
+      "disabled": true,
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
