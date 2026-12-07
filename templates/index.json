@@ -79,12 +79,12 @@
         "slide_height": "medium",
         "content_position": "on-media",
         "color_scheme": "scheme-71dd886e-07bd-46f2-987b-ebd7f90de4b4",
-        "icons_style": "arrows_large",
-        "icons_shape": "none",
+        "icons_style": "chevron_large",
+        "icons_shape": "circle",
         "slideshow_controls_style": "dots",
-        "autoplay": false,
+        "autoplay": true,
         "autoplay_speed": 4,
-        "padding-block-start": 0,
+        "padding-block-start": 60,
         "padding-block-end": 0
       }
     },
