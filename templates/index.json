@@ -84,7 +84,7 @@
         "slideshow_controls_style": "dots",
         "autoplay": true,
         "autoplay_speed": 4,
-        "padding-block-start": 25,
+        "padding-block-start": 30,
         "padding-block-end": 0
       }
     },
